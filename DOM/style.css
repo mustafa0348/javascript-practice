@@ -1,0 +1,204 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =========================================
+   BODY
+========================================= */
+
+body {
+    background-color: #f4f4f4;
+    color: black;
+    min-height: 100vh;
+    padding: 40px;
+    transition: 0.4s;
+}
+
+
+/* =========================================
+   MAIN TITLE
+========================================= */
+
+#title {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 40px;
+    color: darkblue;
+}
+
+
+/* =========================================
+   PARAGRAPH
+========================================= */
+
+.text {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+
+/* =========================================
+   LIST
+========================================= */
+
+ul {
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    list-style: none;
+}
+
+li {
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: white;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+input {
+    width: 300px;
+    display: block;
+    margin: 10px auto;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: darkblue;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+
+/* =========================================
+   SUM BUTTON
+========================================= */
+
+#btn {
+    display: block;
+    margin: 20px auto;
+}
+
+
+/* =========================================
+   CALCULATOR CONTAINER
+========================================= */
+
+.container {
+    width: 400px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================================
+   CALCULATOR TITLE
+========================================= */
+
+#name {
+    text-align: center;
+    margin-bottom: 20px;
+    color: darkblue;
+}
+
+
+/* =========================================
+   CALCULATOR BUTTONS
+========================================= */
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   RESULT
+========================================= */
+
+#result {
+    text-align: center;
+    margin-top: 20px;
+    color: green;
+}
+
+
+/* =========================================
+   DARK MODE BUTTON
+========================================= */
+
+#modeBtn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+
+/* =========================================
+   DARK MODE
+========================================= */
+
+.dark {
+    background-color: #111;
+    color: white;
+}
+
+.dark .container {
+    background-color: #222;
+}
+
+.dark input {
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark li {
+    background-color: #333;
+    color: white;
+}
+
+.dark #title {
+    color: cyan;
+}
+
+.dark #name {
+    color: cyan;
+}

@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+h1 {
+    background: #333;
+    color: white;
+    padding: 15px;
+}
+
+.container {
+    margin: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#output {
+    margin: 20px auto;
+    width: 60%;
+    text-align: left;
+}
+
+.card {
+    background: white;
+    padding: 10px;
+    margin: 10px;
+    border-left: 5px solid #007bff;
+}

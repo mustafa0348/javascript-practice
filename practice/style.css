@@ -1,0 +1,37 @@
+body{text-align: center;}
+.btn {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    
+}
+.increase-btn {
+    background-color: green;
+}
+
+.decrease-btn {
+    background-color: red;
+}
+
+.reset-btn {
+    background-color: gray;
+}
+
+#countbox {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+
+    background-color: #1e1e1e;
+    color: white;
+
+    text-align: center;
+
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+#count {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+

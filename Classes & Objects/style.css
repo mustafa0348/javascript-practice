@@ -1,0 +1,65 @@
+/* BODY STYLE */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f172a;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+/* HEADING */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #38bdf8;
+}
+
+/* CARD */
+.card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.3);
+}
+
+/* SUB HEADING */
+h2 {
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #38bdf8;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    background-color: #0ea5e9;
+    transform: scale(1.05);
+}
+
+/* RESULT BOX */
+.resultBox {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #334155;
+    border-radius: 10px;
+    line-height: 1.8;
+    min-height: 40px;
+}

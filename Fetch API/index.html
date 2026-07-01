@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API Learning Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🚀 Fetch API Learning Center</h1>
+     
+    <h1 id="clock">mustafa</h1>
+
+    <section class="box">
+        <h2>1. AJAX Kya Hai?</h2>
+
+        <p>
+            AJAX ka matlab:
+            <strong>Asynchronous JavaScript And XML</strong>
+        </p>
+
+        <p>
+            AJAX page reload kiye bina server se data bhejne aur lene ke liye use hota hai.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2>2. JSON Kya Hai?</h2>
+
+        <pre>
+{
+  "id":1,
+  "name":"Ali",
+  "city":"Karachi"
+}
+        </pre>
+
+        <p>
+            JSON server aur frontend ke darmiyan data transfer karne ka standard format hai.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2>3. Fetch API Flow</h2>
+
+        <div class="flow">
+            Browser
+            ↓
+            Fetch()
+            ↓
+            Server/API
+            ↓
+            JSON Data
+            ↓
+            Promise Resolve
+            ↓
+            Display Data
+        </div>
+    </section>
+
+    <section class="box">
+        <h2>4. Fetch Data Using Promise</h2>
+
+        <button id="promiseBtn">
+            Load Users (Promise)
+        </button>
+
+        <div id="promiseData"></div>
+    </section>
+
+    <section class="box">
+        <h2>5. Fetch Data Using Async Await</h2>
+
+        <button id="asyncBtn">
+            Load Users (Async Await)
+        </button>
+
+        <div id="asyncData"></div>
+    </section>
+
+    <section class="box">
+        <h2>6. Fetch Options Example</h2>
+
+        <pre>
+fetch(url,{
+ method:"POST",
+ headers:{
+   "Content-Type":"application/json"
+ },
+ body:JSON.stringify(data)
+})
+        </pre>
+
+        <table>
+            <tr>
+                <th>Option</th>
+                <th>Purpose</th>
+            </tr>
+
+            <tr>
+                <td>method</td>
+                <td>GET, POST, PUT, DELETE</td>
+            </tr>
+
+            <tr>
+                <td>headers</td>
+                <td>Extra Information</td>
+            </tr>
+
+            <tr>
+                <td>body</td>
+                <td>Data Send Karna</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="box">
+        <h2>7. Promise Chain Visual</h2>
+
+        <pre>
+fetch(url)
+
+.then(response => response.json())
+
+.then(data => {
+   console.log(data)
+})
+
+.catch(error => {
+   console.log(error)
+})
+        </pre>
+    </section>
+
+    <section class="box">
+        <h2>8. Async Await Visual</h2>
+
+        <pre>
+async function getUsers(){
+
+ const response =
+ await fetch(url)
+
+ const data =
+ await response.json()
+
+ console.log(data)
+}
+        </pre>
+    </section>
+
+    <section class="box">
+        <h2>9. Console Output</h2>
+
+        <button id="demoBtn">
+            Run Demo
+        </button>
+    </section>
+
+    <script src="FetchAPI.js"></script>
+
+</body>
+
+</html>

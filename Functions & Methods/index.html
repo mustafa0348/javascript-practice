@@ -1,0 +1,88 @@
+<!-- ================= HTML FILE (index.html) ================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Functions Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🚀 JavaScript Functions Guide</h1>
+
+  <div class="card">
+    <h2> 1️⃣ Simple Function</h2>
+    <p>Function ek reusable block hota hai jo ek kaam karta hai.</p>
+    <code>
+function greet() {
+  console.log("Hello bhai");
+}
+
+greet();
+    </code>
+  </div>
+
+  <div class="card">
+    <h2>2️⃣ Function with Parameters</h2>
+    <p>Parameters input hota hai jo function ko diya jata hai.</p>
+    <code>
+function greet(name) {
+  console.log("Hello " + name);
+}
+
+greet("Ali");
+    </code>
+  </div>
+
+  <div class="card">
+    <h2>3️⃣ Return Function</h2>
+    <p>Return value wapas deta hai.</p>
+    <code>
+function add(a, b) {
+  return a + b;
+}
+
+let result = add(5, 3);
+console.log(result);
+    </code>
+  </div>
+
+  <div class="card">
+    <h2>4️⃣ Arrow Function</h2>
+    <p>Modern JS function syntax.</p>
+    <code>
+const add = (a, b) => {
+  return a + b;
+};
+    </code>
+  </div>
+
+  <div class="card">
+    <h2>5️⃣ Function Example (DSA Style)</h2>
+    <p>Array ka max nikalna function ke through.</p>
+    <code>
+function findMax(arr) {
+  let max = arr[0];
+
+  for (let num of arr) {
+    if (num > max) {
+      max = num;
+    }
+  }
+
+  return max;
+}
+
+console.log(findMax([10, 50, 30]));
+    </code>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Yaad Rakhne Ka Formula</h2>
+    <code>
+Input → Process → Output
+    </code>
+  </div>
+<script src="FunctionsMethods.js"></script>
+</body>
+</html>
