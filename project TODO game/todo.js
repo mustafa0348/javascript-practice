@@ -99,3 +99,5 @@ resetBtn.addEventListener("click", () => {
     turnX = true
     result.innerText = "Player x Turn"
 })
+// mustafa chuhan 
+// cheak comt git 
